@@ -22,3 +22,7 @@ Personal profile of a Computer Engineering student
 - Improve my Python programming skills.
 - Learn new technologies.
 - Build practical programming projects.
+
+## Projects 🚀
+
+- Currently learning Python and exploring programming projects.
