@@ -12,3 +12,7 @@ Personal profile of a Computer Engineering student
 🌱 I'm developing my programming skills.
 
 🚀 Welcome to my GitHub profile!
+
+## Skills
+
+- Python 🐍
