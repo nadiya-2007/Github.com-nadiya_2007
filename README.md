@@ -16,3 +16,9 @@ Personal profile of a Computer Engineering student
 ## Skills
 
 - Python 🐍
+
+## Goals 🎯
+
+- Improve my Python programming skills.
+- Learn new technologies.
+- Build practical programming projects.
